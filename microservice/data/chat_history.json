@@ -1,0 +1,194 @@
+[
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error calling GenAI API: Client error '400 Bad Request' for url 'https://genailab.tcs.in/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400",
+    "tokens": 30,
+    "latency_ms": 938.5,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error calling GenAI API: HTTP 400: {\"error\":{\"message\":\"{'error': '/chat/completions: Invalid model name passed in model=gpt-4o. Call `/v1/models` to view available models for your key.'}\",\"type\":\"None\",\"param\":\"None\",\"code\":\"400\"}}",
+    "tokens": 30,
+    "latency_ms": 509.0,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error calling GenAI API: HTTP 400: {\"error\":{\"message\":\"{'error': '/chat/completions: Invalid model name passed in model=gpt-4o. Call `/v1/models` to view available models for your key.'}\",\"type\":\"None\",\"param\":\"None\",\"code\":\"400\"}}",
+    "tokens": 30,
+    "latency_ms": 1487.3,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error calling GenAI API: HTTP 400: {\"error\":{\"message\":\"{'error': '/chat/completions: Invalid model name passed in model=gpt-4o. Call `/v1/models` to view available models for your key.'}\",\"type\":\"None\",\"param\":\"None\",\"code\":\"400\"}}",
+    "tokens": 30,
+    "latency_ms": 459.0,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error calling GenAI API: HTTP 400: {\"error\":{\"message\":\"{'error': '/chat/completions: Invalid model name passed in model=gpt-4o. Call `/v1/models` to view available models for your key.'}\",\"type\":\"None\",\"param\":\"None\",\"code\":\"400\"}}",
+    "tokens": 30,
+    "latency_ms": 409.1,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error calling GenAI API: HTTP 404: {\"detail\":\"Not Found\"}",
+    "tokens": 30,
+    "latency_ms": 478.2,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error calling GenAI API: HTTP 404: {\"detail\":\"Not Found\"}",
+    "tokens": 30,
+    "latency_ms": 933.1,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Error: HTTP 401: {\"error\":{\"message\":\"Authentication Error, Invalid proxy server token passed. Received API Key = sk-...-AEw, Key Hash (Token) =8694f554cf45825aaefbc77cfa3bcff269bb0f1fa0a209297eb9f8929b9c30d9. Unable to find token in cache or `LiteLLM_VerificationTokenTable`\",\"type\":\"token_not_found_in_db\",\"param\":\"key\",\"code\":\"401\"}}",
+    "tokens": 30,
+    "latency_ms": 473.6,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hi",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I assist you today?",
+    "tokens": 43,
+    "latency_ms": 1350.9,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "Hello",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I assist you today?",
+    "tokens": 43,
+    "latency_ms": 1500.3,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "How are you ?",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "I'm just a computer program, so I don't have feelings, but I'm here and ready to help you! How can I assist you today?",
+    "tokens": 65,
+    "latency_ms": 3030.1,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "My Phone number os +91 988726652",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "For your privacy and security, please avoid sharing personal information like phone numbers in public or online conversations. How can I assist you today?",
+    "tokens": 70,
+    "latency_ms": 2438.4,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "My Phone number os +91 988726652\r\n",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "I noticed you shared your phone number. How can I assist you with it?",
+    "tokens": 60,
+    "latency_ms": 2817.0,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "My Phone number os +91 988726652\r\n",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "I've noted that your phone number is +91 988726652. How can I assist you further?",
+    "tokens": 65,
+    "latency_ms": 4357.5,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "My Phone number os +91 988726652",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "I've noted your phone number as +91 988726652. How can I assist you further?",
+    "tokens": 63,
+    "latency_ms": 4657.8,
+    "rag_used": false
+  },
+  {
+    "role": "user",
+    "content": "My Phone number os +91 988726652\r\n",
+    "blocked": false
+  },
+  {
+    "role": "assistant",
+    "content": "Thanks for sharing your phone number. How can I assist you further?",
+    "tokens": 58,
+    "latency_ms": 3978.6,
+    "rag_used": false
+  }
+]
